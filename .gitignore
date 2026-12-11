@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.envrc
+.DS_Store
+outputs/
+logs/
+wandb/
+swanlog/
+paper/tables/
+paper/figures/

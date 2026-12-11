@@ -1,0 +1,105 @@
+{
+  "total_heldout_perturbations": 3045,
+  "gene_total": 2061,
+  "drug_total": 984,
+  "zero_leakage_verified": true,
+  "suites": {
+    "val_hct116_120": {
+      "n": 120,
+      "quadrants": {
+        "id_seen": 40,
+        "id_unseen": 80
+      },
+      "in_kd_true": 105,
+      "in_kd_false": 15,
+      "size_buckets": {
+        "large_61_200": 19,
+        "small_10_25": 54,
+        "xlarge_201p": 25,
+        "mid_26_60": 22
+      },
+      "v3_subset_overlap": 120
+    },
+    "test_hct116_160": {
+      "n": 160,
+      "quadrants": {
+        "id_seen": 60,
+        "id_unseen": 100
+      },
+      "in_kd_true": 134,
+      "in_kd_false": 26,
+      "size_buckets": {
+        "mid_26_60": 28,
+        "large_61_200": 27,
+        "small_10_25": 71,
+        "xlarge_201p": 34
+      },
+      "v3_subset_overlap": 160
+    },
+    "ood_rpe1_full_903": {
+      "n": 903,
+      "quadrants": {
+        "ood_cl_seen": 544,
+        "double_ood": 359
+      },
+      "in_kd_true": 706,
+      "in_kd_false": 197,
+      "size_buckets": {
+        "xlarge_201p": 575,
+        "small_10_25": 122,
+        "large_61_200": 134,
+        "mid_26_60": 72
+      },
+      "v3_subset_overlap": 120
+    },
+    "ood_jurkat_full_878": {
+      "n": 878,
+      "quadrants": {
+        "ood_cl_seen": 625,
+        "double_ood": 253
+      },
+      "in_kd_true": 751,
+      "in_kd_false": 127,
+      "size_buckets": {
+        "xlarge_201p": 417,
+        "large_61_200": 192,
+        "small_10_25": 121,
+        "mid_26_60": 148
+      },
+      "v3_subset_overlap": 120
+    },
+    "drug_unseen_full_400": {
+      "n": 400,
+      "quadrants": {
+        "id_unseen": 400
+      },
+      "in_kd_true": 320,
+      "in_kd_false": 80,
+      "size_buckets": {
+        "xlarge_201p": 398,
+        "large_61_200": 2
+      },
+      "v3_subset_overlap": 150
+    },
+    "drug_ood_cl_full_584": {
+      "n": 584,
+      "quadrants": {
+        "ood_cl_seen": 484,
+        "double_ood": 100
+      },
+      "in_kd_true": 564,
+      "in_kd_false": 20,
+      "size_buckets": {
+        "xlarge_201p": 581,
+        "large_61_200": 3
+      },
+      "v3_subset_overlap": 150
+    }
+  },
+  "overall_quadrants": {
+    "id_seen": 100,
+    "id_unseen": 580,
+    "ood_cl_seen": 1653,
+    "double_ood": 712
+  }
+}
